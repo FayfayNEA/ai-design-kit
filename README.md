@@ -34,6 +34,19 @@ frontend/
 
 The renderer is intentionally dumb: every component it can draw exists because it's declared in `components.schema.json`. Adding a new component means updating the schema first — the contract drives the implementation, not the other way around.
 
+## Design review skills
+
+The kit includes four optional agent skills for reviewing rendered interfaces:
+
+- [Accessibility](.agents/skills/better-accessibility/SKILL.md) covers keyboard navigation, focus, forms, and screen-reader behavior.
+- [Color](.agents/skills/better-colors/SKILL.md) covers measured contrast and semantic color-token audits.
+- [Layout](.agents/skills/better-layout/SKILL.md) covers responsive layout, long translations, and right-to-left reading order.
+- [Typography](.agents/skills/better-typography/SKILL.md) covers type scale, wrapping, truncation, and readable labels.
+
+Use them as review guidance alongside the kit’s existing tokens and component schema. Apply recommendations through the kit’s declared vocabulary. Agent tools that support project skills can load them from `.agents/skills/`.
+
+These skills are copied from [Jakub Krehel’s skills repository at `1029583`](https://github.com/jakubkrehel/skills/tree/102958398bc713f27ac352d84c0d3efce0544e95). See the [upstream MIT license](.agents/skills/LICENSE-jakubkrehel).
+
 ## Running it
 
 **Backend**
