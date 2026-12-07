@@ -1,6 +1,6 @@
 # AI Design Kit
 
-A small design system built to be **read and generated from by an AI coding tool**, not just documented for humans.
+A design playbook and a machine-readable design system for websites, products, and other visual work.
 
 Most component libraries are consumed by developers writing JSX by hand. This one is different: the tokens and component vocabulary are expressed as plain, portable JSON — a `tokens.json` and a `components.schema.json` — with no framework dependency. An LLM is handed that contract as its entire vocabulary, asked to describe a screen in plain English, and its output is **validated against the JSON Schema before it's ever trusted to render**. If the model hallucinates a field or a component type that isn't in the contract, generation fails loudly with the exact validation error — instead of silently reaching the renderer as broken or ungoverned UI.
 
@@ -34,33 +34,11 @@ frontend/
 
 The renderer is intentionally dumb: every component it can draw exists because it's declared in `components.schema.json`. Adding a new component means updating the schema first — the contract drives the implementation, not the other way around.
 
-## Design skills
+## Design playbook
 
-Choose the skill that fits the deliverable. Agent tools that support project skills can load them from `.agents/skills/`.
+Start with [Design direction](DESIGN.md). It covers the full workflow for a website, product, prototype, diagram, or presentation. Use it solo, or involve sub-agents when help on distinct tasks would speed things up.
 
-| Skill | Use it for |
-| --- | --- |
-| [Design direction](.agents/skills/design-direction/SKILL.md) | Visual concepts, hierarchy, and product-specific art direction |
-| [Interface motion](.agents/skills/interface-motion/SKILL.md) | Transitions, gestures, interruption, and reduced motion |
-| [Prototype workbench](.agents/skills/prototype-workbench/SKILL.md) | Editable prototypes, component states, and design comparisons |
-| [Diagram storytelling](.agents/skills/diagram-storytelling/SKILL.md) | Architecture, flows, and system explanations |
-| [Presentation design](.agents/skills/presentation-design/SKILL.md) | Narrative, slide design, and export checks |
-| [Reference rebuild](.agents/skills/reference-rebuild/SKILL.md) | Rebuilding authorized designs and verifying parity |
-
-These six guides are independently written. They draw on ideas from [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design), [Impeccable](https://github.com/pbakaus/impeccable), [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [Taste Skill](https://github.com/Leonxlnx/taste-skill), [Hallmark](https://github.com/Nutlope/hallmark), [Emil Kowalski’s skills](https://github.com/emilkowalski/skills), [Open Design](https://github.com/nexu-io/open-design), [Diagram Design](https://github.com/cathrynlavery/diagram-design), [Archify](https://github.com/tt-a1i/archify), [Frontend Slides](https://github.com/zarazhangrui/frontend-slides), and the [reference rebuild workflow](https://github.com/JCodesMore/ai-website-cloner-template).
-
-### Detailed interface checks
-
-The kit also includes four skills for reviewing rendered interfaces:
-
-- [Accessibility](.agents/skills/better-accessibility/SKILL.md) covers keyboard navigation, focus, forms, and screen-reader behavior.
-- [Color](.agents/skills/better-colors/SKILL.md) covers measured contrast and semantic color-token audits.
-- [Layout](.agents/skills/better-layout/SKILL.md) covers responsive layout, long translations, and right-to-left reading order.
-- [Typography](.agents/skills/better-typography/SKILL.md) covers type scale, wrapping, truncation, and readable labels.
-
-Use them as review guidance alongside the kit’s existing tokens and component schema. Apply recommendations through the kit’s declared vocabulary.
-
-These four skills are copied from [Jakub Krehel’s skills repository at `1029583`](https://github.com/jakubkrehel/skills/tree/102958398bc713f27ac352d84c0d3efce0544e95). See the [upstream MIT license](.agents/skills/LICENSE-jakubkrehel).
+The [design guides](design-system/guides/) provide more detail on visual direction, motion, prototypes, diagrams, presentations, and authorized rebuilds, plus accessibility, color, layout, and typography checks.
 
 ## Running it
 
