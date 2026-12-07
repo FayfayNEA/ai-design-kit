@@ -11,9 +11,9 @@ description: Plan, build, or debug interaction motion for menus, dialogs, drag g
 - Test entry and exit, rapid clicks, reversal, touch input, and keyboard focus. In reduced-motion mode, use a low-motion or immediate change while keeping the new state and outcome clear.
 - Deliver the working interaction and name the paths or devices you actually tested.
 
-## Fay's motion preferences
+## Motion and demo video rules
 
-These come from Fay's feedback on product demos, hero videos and step-by-step explainer clips. Use them with [Fay's taste](../fays-taste/SKILL.md).
+These come from feedback on product demos, hero videos and step-by-step explainer clips. Use them with [What to reject](../what-to-reject/SKILL.md).
 
 ### Feel
 

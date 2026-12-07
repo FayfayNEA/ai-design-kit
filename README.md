@@ -6,9 +6,9 @@ A collection of Markdown design skills grounded in Fay’s product design princi
 
 | Guide | Use it for |
 | --- | --- |
-| [Fay's taste](design-system/guides/fays-taste/SKILL.md) | What Fay likes and rejects, and the tells that make work look generated |
+| [What to reject](design-system/guides/what-to-reject/SKILL.md) | What design should reject and what makes work look generated |
 | [Visual direction](design-system/guides/design-direction/SKILL.md) | Concept, hierarchy, and visual identity |
-| [Interface motion](design-system/guides/interface-motion/SKILL.md) | Transitions, gestures, reduced motion, and Fay's demo video preferences |
+| [Interface motion](design-system/guides/interface-motion/SKILL.md) | Transitions, gestures, reduced motion, and demo video rules |
 | [Prototypes](design-system/guides/prototype-workbench/SKILL.md) | Editable explorations, component states, and comparisons |
 | [Diagrams](design-system/guides/diagram-storytelling/SKILL.md) | Flows, architecture, and explanations |
 | [Presentations](design-system/guides/presentation-design/SKILL.md) | Narrative, slides, and export checks |

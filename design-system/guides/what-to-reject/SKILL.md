@@ -1,11 +1,11 @@
 ---
-name: fays-taste
-description: Fay's design taste. What she likes, what she rejects, and the tells that make work look generated. Use on any website, product screen, demo video, diagram or deck that should feel deliberately designed rather than produced by a model, or when someone asks to "make it look like Fay designed it".
+name: what-to-reject
+description: What design should reject and what makes work look generated. Use on any website, product screen, demo video, diagram or deck that should feel deliberately designed rather than produced by a model.
 ---
 
-# Fay's taste
+# What to reject
 
-These preferences come from Fay's own words and from real feedback she has given on site pages, product screens and demo videos. They cover approach and form, not a palette: each project picks its own colours and type. Where a project's own design system disagrees, the project wins.
+These rules come from real design feedback on site pages, product screens and demo videos. They cover approach and form, not a palette: each project picks its own colours and type. Where a project's own design system disagrees, the project wins.
 
 ## What the work is for
 
@@ -30,7 +30,7 @@ These preferences come from Fay's own words and from real feedback she has given
 - **Ramp:** demo friendly. Anyone can see what the software is and does in seconds.
 - In practice: let the product carry the page, cut the UI down to what the person needs, leave room to breathe, and show the software working instead of describing it.
 
-## How she works
+## How to work
 
 - **One idea per screen, at a large size.** A small card can't hold a list and a side panel. Two headlines means two frames.
 - **Real detail over generic nouns.** The real rule, the real person, the real sentence they would say.
