@@ -154,3 +154,21 @@ Keep text selectable by default. `::selection` can carry brand into the reading 
 **Verification.** Without a browser, check declared size and weight per heading level, descending within each semantic section. Check declared line-height, units and measure. Check truncation rules against realistic string lengths. With one, compare computed values, then resize the viewport with real content to catch wrapping, lone last-line words and truncation. Report every check you could not run as `Not verified`.
 
 A standalone review takes its severity ladder and format from [reporting.md](reporting.md).
+
+## Kit additions
+
+These rules were added for this kit and are not part of the original guide.
+
+- **Headlines get weight from size and tight tracking, not bold.** Display text at 400 to 500, tracking about -0.02 to -0.03em at 40px and up, never tighter than -0.04em. No 700 or 800 on big display text.
+- **Each heading level is at least 1.3 times the next** on wide screens and 1.2 below about 1024px. Product UI uses 1.125 to 1.2 because it has more text roles.
+- **Product UI uses a fixed rem scale,** not fluid clamp() headings. One well-tuned sans can carry the whole product.
+- **Display tops out around 6rem.** The hero h1 runs at most three lines at every width and is never smaller than an h2. Test it with its longest likely copy.
+- **Light text on dark** gets slightly more line height, a touch more tracking, and one step more weight if the face looks thin.
+- **Serif body** can run a little wider and needs a little more leading than sans body.
+- **Mark paragraph breaks one way:** space between or a first-line indent, never both.
+- **Break headings by hand only between phrases,** checked at every width it renders.
+- **Trim text boxes on the label, not the button.** Wrap the text in a block span and trim that, then judge the rendered result: mixed-case labels can still look low.
+- **Reading text is 16px or more, line height 1.5 to 1.8, at 7:1 contrast.** Muted colour (4.5:1 or more) is for labels, dates and meta only. No 14px paragraphs or small grey card text.
+- **One size per kind of element across the page.** A big figure never outgrows the h1 or h2, including on a phone.
+- **Small type budget:** one family, or one display plus one text face, at most four font files, 3 to 4 sizes and 2 to 3 weights.
+- **Style the browser's own surfaces** from the palette: selection, caret, scrollbars, focus rings.

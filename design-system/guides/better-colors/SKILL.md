@@ -82,3 +82,17 @@ The space is a look, not a correctness setting. Default to `in oklab`, and reach
 **Verification.** Without a browser: token values, the gamut of every declared color, both theme blocks present and contrast computed from the declared token pair. With one: the background actually rendered behind the text, including opacity and any image beneath it, measured in both light and dark. Report every check you could not run as `Not verified`.
 
 A standalone review takes its severity ladder and format from [reporting.md](reporting.md).
+
+## Kit additions
+
+These rules were added for this kit and are not part of the original guide.
+
+- **The interface stays 90 to 95% neutral.** Colour comes from the photographs, the product and the work. Outside the primary button, focus ring, links and one brand band, the accent covers under 3% of a screen.
+- **Take hue from the product's meaning or its real materials,** never from the category habit (blue because it is fintech).
+- **Secondary text on a coloured surface is a shade of that surface's hue,** never grey and never transparency.
+- **A second neutral layer for sidebars, toolbars and panels,** slightly cooler or warmer than the content surface, instead of borders everywhere.
+- **Lines take a fixed share of the ink colour:** hairlines about 12 to 15%, card borders about 8 to 14%, so every line shares one hue.
+- **No full-strength accent on resting states.** Strong colour is for the current selection, the primary action and live state.
+- **Emphasise text with contrast, not colour.** No marker highlights or coloured bars behind words.
+- **Words on a photograph** only where the crop's calm area is dark and empty, checked at the phone crop too, or on a solid box. No scrims.
+- **Check the palette under common colour-vision deficiencies** as well as for contrast. The accent needs 3:1 against its ground and its label 4.5:1 on it.

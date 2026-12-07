@@ -96,3 +96,34 @@ Never park a critical action where resizing, zoom or scrolling clips it. Keep it
 **Verification.** Without a browser, check logical properties in place of physical ones, container and media queries against the supported viewport list and DOM order against visual order. With one, check every supported width, 320px, 200% zoom and the RTL mirror. Report every check you could not run as `Not verified`.
 
 A standalone review takes its severity ladder and format from [reporting.md](reporting.md).
+
+## Kit additions
+
+These rules were added for this kit and are not part of the original guide.
+
+- **More space above a heading than below it** (about 48px to content on desktop, 32px on a phone).
+- **Rhythm from tight against generous.** Groups hold tight, separation stays generous. Outer margins stay equal everywhere; this is about the intervals inside.
+- **A 4-based scale:** 4, 8, 12, 16, 24, 32, 48, 64, 96, 128.
+- **Squint test.** With detail blurred you still find the primary element, the secondary element and the major groups, in that order.
+- **On sales pages, plan in screens.** The hero is alone on the first screen. Each section is one or two screens tall and at least 55% filled. A block too short for a screen joins the section above. Never centre a short block in an empty screen.
+- **Top-align section content.** Never centre it vertically.
+- **Two text start lines per page:** the left edge and one split line, used for every split. No centred or right-aligned block wider than half the content width. Text stays on one side and the visual on the other; splits never alternate down the page.
+- **Anything wider than half the content runs full width.** In card rows the first card sits on the left line and the last on the right, every row one height and complete.
+- **Bleed both sides or neither.** Only background layers go edge to edge. One image ratio per row.
+- **At the fold a picture is whole or clearly cut.** It ends 24px or more above the fold, or bleeds well past it on purpose. Never a sliver under about 96px.
+- **No more than four options at a decision point.** Group at 5 to 7. Aim for 5 top-level nav items or fewer, one primary action, one or two secondaries, a menu for the rest.
+- **No memory bridges.** If step 3 needs something from step 1, keep it visible at step 3.
+- **Show each action at most twice per screen.** A fixed bottom bar hides while the same action is on screen.
+- **Card internals:** 24px padding or more, a one-line title, at most two lines of 16px body. Titles line up across a row.
+- **Overlays escape their container.** Use a dialog, the popover API, fixed positioning or a portal, not a dropdown clipped by overflow.
+- **Skeletons, not a centred spinner,** while loading. Empty states teach the next action.
+- **App screens have their own density.** Controls 32 to 40px tall with a 44px hit target; marketing controls 44 to 52px. At most two button sizes, at least 6px apart.
+- **A sidebar must be earned.** Start with a top bar. Add a sidebar only past about seven destinations and collapse it below about 960px. Never mix tabs, a sidebar and a bottom bar at the same level. A bottom bar holds at most five destinations.
+- **Tables before cards.** Headers in sentence case that never wrap, horizontal rules only. On a phone keep the column that names the row and the one that acts on it in view.
+- **State lives in the URL.** Filters, tabs, sort and pagination survive refresh and sharing. Back restores scroll, filters and typed input.
+- **The surface ladder.** Separate with whitespace first, then a hairline, then a tinted well, then a card. Cards are for content that is independently interactive or a different kind of thing. Border or shadow, never both. Never a card inside a card.
+- **Padding inside filled boxes has a floor:** sides at least the larger of 8px and half the font size, top and bottom at least the larger of 4px and 0.3 of the font size. Running text never sits within 16px of a phone's edge.
+- **No orphans in a grid.** If the last row is short, change the column count. Split logos evenly (3 and 3, never 5 and 1).
+- **A fixed stacking order:** base, raised, dropdown, sticky, sticky nav, modal, toast, tooltip. Two elements stuck to the same top edge offset by the first one's height.
+- **Chips wrap before they shrink.** A "+3 more" is a working disclosure. Destructive items sit apart from normal navigation.
+- **A modal is the last answer.** Try inline editing and disclosure first, and never put a primary navigation path in a modal.

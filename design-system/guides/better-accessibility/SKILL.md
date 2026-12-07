@@ -128,3 +128,13 @@ Text must survive 200% resize (1.4.4), and the page must reflow at 320px width w
 **Verification.** Without a browser: accessible names on every interactive element, keyboard handlers on non-native controls, focus styles, `prefers-reduced-motion` guards and form labels bound to their inputs. With one: tab the flow in order, read computed names and roles from the accessibility tree, confirm a visible focus indicator at every stop and run an automated audit. Report every check you could not run as `Not verified`.
 
 A standalone review takes its severity ladder and format from [reporting.md](reporting.md).
+
+## Kit additions
+
+These rules were added for this kit and are not part of the original guide.
+
+- **Tooltip timing differs by input.** Open after 800 to 1000ms on hover and at once on focus. It stays while the pointer moves onto it and closes on Escape.
+- **Focus rings appear instantly,** never faded in.
+- **Content is visible with scripts off.** Reveal effects hide content only under a class a script adds, so a failed script never ships a blank page.
+- **Help keeps its place.** Help links sit in the same relative position across pages. Sign-in has a path that doesn't depend on memory or puzzles.
+- **Keyboard reordering is announced.** A focused row moves with the arrow keys, and a polite live region announces its new position.

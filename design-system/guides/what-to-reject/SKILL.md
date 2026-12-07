@@ -101,6 +101,50 @@ Remove these on sight:
 - Generic copy that could belong to any product.
 - Everything centred, the same weight and safe: no single strong move, nothing to touch, nothing to look into.
 
+### Page and layout
+
+- **The same section template every time:** eyebrow, claim heading, two-line lede, three or four cards, repeated down the page. Shape sections from the reader's questions instead.
+- **Eyebrows in any case.** Small text above a heading survives only if it carries a fact, a destination or an identifier.
+- **Splits that alternate left and right** down the page.
+- **Nested cards.** A card, then a patterned panel, then a white UI card reads as three boxes.
+- **Elevation declared twice:** a 1px border under a wide soft shadow. Choose one.
+- **Modals by reflex,** and page-shell clutter: newsletter popups, chat bubbles, help pills, back-to-top squares, award strips.
+- **"Most popular" on the middle pricing plan,** and polished testimonials in threes.
+- **Fake surfaces:** hand-drawn browser bars, a "product UI" of styled boxes holding invented figures, stripe or grid backgrounds with no map or blueprint under them. At most one device frame, with real content in it.
+- **Placeholders standing in for proof:** coloured blocks where photos should be, rows of empty image slots, two dozen identical marks counting a quantity (set the number in type).
+- **Chrome standing in for content:** sparklines, progress rings and soft rectangles that show nothing real.
+- **A circle mask faking a cut-out** of a person or object.
+
+### Type, colour and effects
+
+- **One word picked out in a headline** by italics, bold, colour or a highlight.
+- **An arrow glued after every link and button label.**
+- **A coloured stripe down one side of a card,** or an icon in a coloured tile above every heading.
+- **Unicode glyphs as icons, or mixed icon families.** One library, one stroke weight.
+- **Glow and wash:** blurred orbs, aurora blobs, coloured halos, zero-offset coloured glows used as depth, hard offset shadows outside a truly brutalist world.
+- **The default looks.** Cream paper with a high-contrast serif and a terracotta accent. Near-black with one acid-green accent. A hairline broadsheet with zero radius. Identical rounded cards with the same soft shadow. Framework default indigo or violet. Use one only when the brief asks for it.
+- Glass, grain, dithering and visible sketches are wanted here when they carry the material. The tells are glow and wash, not texture.
+
+### Motion
+
+- A fade-and-slide-up on every section, the same hover lift on every card, hover reactions on things you can't click, images that zoom on hover.
+- Endless pulse or glow loops, parallax on text, scroll-jacking, tilt, carousels, timed tabs, auto-crossfading hero sliders, loaders that hide the words.
+- Charts that redraw from zero on every load, numbers that count up on load, staggered entrances on lists opened daily.
+
+### Voice
+
+- Seamless, robust, empower, supercharge, elevate, effortless, unlock, next-generation, world-class.
+- "Whether you're X or Y", "It's not just X, it's Y", "Say goodbye to", colon titles, three adjectives in a row.
+- Placeholder names like Jane Doe or Acme, invented round figures like "10,000+ teams".
+- A "Sent" or "You're on the list" message with no request behind it.
+
+### Diagrams
+
+- Tangled layouts with no ordering, diagonal connectors, text set sideways along a line.
+- Every node the same box, rows of vendor logos standing in for named services, one box per replica.
+- Dark mode with neon glow to look technical, a sparkle glyph in place of a named transformation.
+- Warning markers on every stage, emoji as sentiment, every layer a different colour.
+
 ## Before calling it done
 
 1. Is it one idea per screen, at a size that can hold it?
