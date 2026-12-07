@@ -1,6 +1,6 @@
 # AI Design Kit
 
-A collection of Markdown design skills grounded in Fay’s product design principles. It covers websites, apps, prototypes, diagrams, and presentations. Start with [Design direction](DESIGN.md) for how to make decisions and check whether a design fits its audience, brand, platform, and constraints.
+A collection of Markdown design skills grounded in product design principles. It covers websites, apps, prototypes, diagrams, and presentations. Start with [Design direction](DESIGN.md) for how to make decisions and check whether a design fits its audience, brand, platform, and constraints.
 
 ## Choose a guide
 

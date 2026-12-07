@@ -6,7 +6,7 @@ Use this playbook for websites, product interfaces, prototypes, diagrams, and pr
 
 Design to help someone understand a product, complete a task, or make a decision. Fix problems in the flow and information hierarchy before refining copy and visuals. Favor a simpler solution when it meets the same need. Make the tradeoffs visible when user goals, business needs, technical constraints, accessibility, or maintenance pull in different directions.
 
-When design goals compete, use Fay’s order: user understanding, task completion, error prevention, accessibility, trust, performance, consistency, business value, then visual polish. Accessibility and legal requirements still apply. Review the work directly and explain what evidence supports the recommendation and where you’re making an assumption.
+When design goals compete, use this order: user understanding, task completion, error prevention, accessibility, trust, performance, consistency, business value, then visual polish. Accessibility and legal requirements still apply. Review the work directly and explain what evidence supports the recommendation and where you’re making an assumption.
 
 ## Check the fit
 
@@ -15,7 +15,7 @@ When design goals compete, use Fay’s order: user understanding, task completio
 - **System and platform.** Does it belong with the surrounding screens, work with the platform’s interaction patterns, and hold up across screen sizes, content, and states? Reuse a component when it fits. Explain the gap before extending it.
 - **Delivery.** Can the team build and maintain it? Match fidelity to the decision, call out implementation effort when it changes the recommendation, and deliver the editable source when the next person needs to work with it.
 
-This approach comes from Fay’s [Product Design Mission](https://github.com/FayfayNEA/skills/blob/main/product-design-mission/SKILL.md) and [product design workflow](https://github.com/FayfayNEA/agents/blob/main/design/product-designer.md).
+This approach comes from the [Product Design Mission](https://github.com/FayfayNEA/skills/blob/main/product-design-mission/SKILL.md) and [product design workflow](https://github.com/FayfayNEA/agents/blob/main/design/product-designer.md).
 
 ## Start with the audience and the job
 
