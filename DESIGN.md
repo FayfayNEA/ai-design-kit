@@ -1,6 +1,21 @@
 # Design direction
 
-Use this playbook for websites, product interfaces, prototypes, diagrams, and presentations. Start with the shared workflow below, then use the section that fits the deliverable. The kit’s [tokens](design-system/tokens.json) and [component schema](design-system/components.schema.json) describe what its demo renderer can produce. The design guidance also applies when the deliverable uses a different system.
+Use this playbook for websites, product interfaces, prototypes, diagrams, and presentations. Start with the shared workflow below, then use the section that fits the work.
+
+## What good design needs to do
+
+Design to help someone understand a product, complete a task, or make a decision. Fix problems in the flow and information hierarchy before refining copy and visuals. Favor a simpler solution when it meets the same need. Make the tradeoffs visible when user goals, business needs, technical constraints, accessibility, or maintenance pull in different directions.
+
+When design goals compete, use Fay’s order: user understanding, task completion, error prevention, accessibility, trust, performance, consistency, business value, then visual polish. Accessibility and legal requirements still apply. Review the work directly and explain what evidence supports the recommendation and where you’re making an assumption.
+
+## Check the fit
+
+- **Person and task.** Does it make sense to the intended audience in the moment they need it? Test the main path and how people recover if something goes wrong.
+- **Product and brand.** Does the design feel specific to this product? Use its real content, approved assets, and established conventions. Keep a visual idea only if it helps tell the story or use the interface.
+- **System and platform.** Does it belong with the surrounding screens, work with the platform’s interaction patterns, and hold up across screen sizes, content, and states? Reuse a component when it fits. Explain the gap before extending it.
+- **Delivery.** Can the team build and maintain it? Match fidelity to the decision, call out implementation effort when it changes the recommendation, and deliver the editable source when the next person needs to work with it.
+
+This approach comes from Fay’s [Product Design Mission](https://github.com/FayfayNEA/skills/blob/main/product-design-mission/SKILL.md) and [product design workflow](https://github.com/FayfayNEA/agents/blob/main/design/product-designer.md).
 
 ## Start with the audience and the job
 
@@ -14,7 +29,7 @@ Use this playbook for websites, product interfaces, prototypes, diagrams, and pr
 - Use existing type, spacing, color, and component roles first. Decide which edges align, which groups belong together, and where the emphasis goes. Use a card, divider, badge, or label when it conveys a boundary, state, or information a reader needs.
 - Define type roles around actual content. Check headings with realistic wrapping, numbers with changing lengths, and labels at the smallest supported size. Use contrast measured on the rendered foreground and background, including overlays and muted states.
 - Link shared decisions to the project’s design system. Document a local exception next to the surface that needs it. When it appears on several surfaces, check the affected consumers before promoting it to a shared rule.
-- For this kit’s generator, build with the declared components and validate the screen spec against the schema before rendering. If the brief needs a missing component, describe the gap. Extending the kit means updating the contract and renderer together.
+- If the project uses a schema or component contract, validate generated designs against it. When the brief requires a different behavior, document which component or token would need to change.
 
 ## Choose the approach for the deliverable
 
