@@ -55,6 +55,10 @@ This approach comes from Fay’s [Product Design Mission](https://github.com/Fay
 - When reviewing a revision, compare it with the base at matching widths and states. Separate a new regression from a pre-existing issue. Record a concrete reproduction, impact, and fix for each material finding. A screenshot, measurement, or short interaction recording is enough when it proves the point.
 - Deliver the source or link the user asked for. Note which flows, sizes, or exports you checked and any limit that affects handoff.
 
+## Fay's taste
+
+Before handing anything off, run it against [Fay's taste](design-system/guides/fays-taste/SKILL.md): one idea per screen, one strong move, colour only where it means something, calm failure states with no red, one corner radius, even spacing, and none of the tells that make work look generated (gradients, emojis, monospace micro-labels, stat triplets, decorative status chips). For motion and demo videos, see the preferences at the end of [Interface motion](design-system/guides/interface-motion/SKILL.md).
+
 ## Optional collaboration
 
 One person can use the full workflow. Add sub-agents only if parallel work would save time, such as separate desktop and mobile checks or reviewing independent sections. Give each the same brief and design rules, a distinct task, and a clear result to return. The person leading the work integrates the results and checks the finished design.
