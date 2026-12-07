@@ -41,6 +41,32 @@ These preferences come from Fay's own words and from real feedback she has given
 - **Do what the brief says.** Restate it as a short plan (screens, copy, sizes) and confirm before building. No extra panels, beats or references nobody asked for.
 - **Keep superseded work** hidden and labelled, never deleted.
 
+## Influences
+
+Reach for these when a direction needs a point of view. Take the idea behind each one, never a copy of its look.
+
+- **Frank Gehry.** Bilbao is a favourite. A designer who uses new tools, like aerospace software for architecture, and changes what design can be.
+- **Antoni Gaudí.** Organic form that starts from drawing and grows from there.
+- **Morphosis.** Layered, sharp, technical architecture.
+- **Ray Eames and Eileen Gray.** Simple and beautiful, with humanism at the centre.
+- **Marcel Duchamp.** Absurdism and reframing the everyday.
+- **Salvador Dalí.** Working on the subconscious instead of the literal.
+- **Jackson Pollock,** especially the black and cream works. Saying a lot with two colours.
+- **Claes Oldenburg.** Everyday objects at absurd scale.
+- **Louise Bourgeois.** *Maman*, the giant spider at the Guggenheim Bilbao. Dark, monumental, emotional.
+- **Leonora Carrington.** Surreal, dreamlike worlds.
+- **MSCHF and Liquid Death.** Raw, absurd, captivating brands that make people think. Rebellion with something behind it, never for its own sake.
+
+### Mood
+
+- Diagrams as images: dot-matrix figures, curve tables, geometry plates, idea maps, contour site plans, annotated photos. Dithering and experimental type.
+- Architecture that has become the drawing: exploded axonometrics, and models shot like drawings.
+- Glass and chrome forms beside technical annotation.
+- Glassmorphism done well: a frosted card over a living, blurred image behind it.
+- Hand-made material: cutout collage, sketches, stickers, polaroids, screen-printing.
+- Organic and real things (trees, plants, old buildings) next to the futuristic. Dark and gothic is allowed.
+- Collage as a way of building a new world out of what is already around you.
+
 ## Layout
 
 - **One corner radius** across the whole product, plus true pills and circles (radius half the height). No in-between values like 16, 18 or 22 drifting in.
