@@ -17,6 +17,7 @@ One path for any design job. Read [Design direction](DESIGN.md) once for how to 
 
 - New direction: [Visual direction](design-system/guides/design-direction/SKILL.md). Name the rut, find the idea in the audience's world, name the signature, score the plan.
 - Refinement: read what exists first and keep its look. A refinement is not a redesign.
+- Give each reference one job. Point to the exact frame, timestamp or interaction and name what to borrow. For example, a film can guide the pacing while the product’s own components and illustrations determine the look.
 
 ## 3. Build
 

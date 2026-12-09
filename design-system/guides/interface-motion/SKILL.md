@@ -11,6 +11,15 @@ description: Plan, build, or debug interaction motion for menus, dialogs, drag g
 - Test entry and exit, rapid clicks, reversal, touch input, and keyboard focus. In reduced-motion mode, use a low-motion or immediate change while keeping the new state and outcome clear.
 - Deliver the working interaction and name the paths or devices you actually tested.
 
+## Brief a motion reference
+
+- Describe the trigger, which object moves, where it starts, what changes midway and where it settles. Identify what stays still. When reviewing a render, point to the first frame that diverges and describe the change there.
+- Prototype the uncertain moment first. For a palm tutorial, compare the open hand, fingertip contact and confirmation at phone size. Play just that passage to check whether the gesture reads before rendering the full film.
+
+Example brief: “Use the approved still for the grip and camera angle. Push in as the hand rises. Once the display and gesturing hand are both visible, hold the camera still. Keep the dots inside the display and the instruction above the illustration. Hold the joined dot before showing the check. At 402 px wide with sound off, can someone tell when to bring their fingers together?”
+
+Adapted from [Raksha Tated’s walkthrough of briefing and refining an interaction](https://www.raksha.design/bytes/frontend-coding-with-agents).
+
 ## When to animate at all
 
 - **Decide by how often it's seen.** Anything seen 100 or more times a day, or started from the keyboard, gets no animation. Things seen tens of times a day get a barely visible change. Modals, drawers and toasts get normal motion. Only rare or first-run moments get more.
