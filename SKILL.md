@@ -30,6 +30,7 @@ One path for any design job. Read [Design direction](DESIGN.md) once for how to 
 | Diagram | [Diagrams](design-system/guides/diagram-storytelling/SKILL.md) |
 | Deck | [Presentations](design-system/guides/presentation-design/SKILL.md) |
 | Authorized rebuild | [Reference rebuilds](design-system/guides/reference-rebuild/SKILL.md) |
+| Study a visual reference in an editable canvas | [Extract taste](design-system/guides/extract-taste/SKILL.md) |
 | Type, colour, layout, accessibility details | [Typography](design-system/guides/better-typography/SKILL.md), [Colour](design-system/guides/better-colors/SKILL.md), [Layout](design-system/guides/better-layout/SKILL.md), [Accessibility](design-system/guides/better-accessibility/SKILL.md) |
 
 ## 4. Reject
