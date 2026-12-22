@@ -16,6 +16,7 @@ A collection of Markdown design skills grounded in product design principles. It
 | [Diagrams](design-system/guides/diagram-storytelling/SKILL.md) | Flows, architecture, and explanations |
 | [Presentations](design-system/guides/presentation-design/SKILL.md) | Narrative, slides, and export checks |
 | [Reference rebuilds](design-system/guides/reference-rebuild/SKILL.md) | Rebuilding approved designs and checking the result |
+| [Extract taste](design-system/guides/extract-taste/SKILL.md) | Study a visual reference in an editable canvas |
 | [Accessibility](design-system/guides/better-accessibility/SKILL.md), [color](design-system/guides/better-colors/SKILL.md), [layout](design-system/guides/better-layout/SKILL.md), and [typography](design-system/guides/better-typography/SKILL.md) | Detailed interface checks |
 
 Read the playbook and the guide that fits your current work. The workflow works solo, with optional collaborators if they help.
